@@ -15,6 +15,8 @@ public final class MyBatisLogParser {
     public static String extractPrepared(String text) {
         if (text == null) {
             return null;
+
+
         }
         Matcher matcher = PREPARING.matcher(text);
         return matcher.find() ? matcher.group(1).trim() : null;
