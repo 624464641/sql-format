@@ -1,0 +1,37 @@
+<idea-plugin>
+    <id>com.xh.sqlformat</id>
+    <name>XH SQL Formatter</name>
+    <vendor email="" url="">xh</vendor>
+
+    <description><![CDATA[
+    把 SQL 变成可以直接执行的样子：<br/>
+    <ul>
+      <li>支持 MyBatis 日志 Preparing/Parameters、XML <code>#{param}</code> / <code>${column}</code>、JDBC <code>?</code>、命名参数 <code>:name</code></li>
+      <li>自动拼接参数值（类型推断、转义、IN 列表）</li>
+      <li>SQL 关键字大写、子句换行缩进，语法高亮</li>
+      <li>右侧工具窗口 + 编辑器右键双入口</li>
+    </ul>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="XH SQL" secondary="true" anchor="right"
+                    factoryClass="com.xh.sqlformat.ui.SqlToolWindowFactory"/>
+        <notificationGroup id="XH SQL" displayType="BALLOON"/>
+        <projectService serviceImplementation="com.xh.sqlformat.ui.SqlResultService"/>
+        <consoleFilterProvider implementation="com.xh.sqlformat.console.SqlConsoleFilterProvider"/>
+        <postStartupActivity implementation="com.xh.sqlformat.console.ConsoleHighlightStartup"/>
+    </extensions>
+
+    <actions>
+        <action id="xh.sqlformat.convertSelection"
+                class="com.xh.sqlformat.action.ConvertSqlAction"
+                text="小花 SQL"
+                description="把选中的 SQL / MyBatis 日志转为可直接执行的 SQL">
+            <add-to-group group-id="EditorPopupMenu" anchor="last"/>
+            <add-to-group group-id="ConsoleEditorPopupMenu" anchor="last"/>
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt shift F"/>
+        </action>
+    </actions>
+</idea-plugin>

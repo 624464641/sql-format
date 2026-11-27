@@ -1,0 +1,55 @@
+﻿exists=True
+d--h-- .git
+d----- .idea
+d----- .workbuddy
+d----- docs
+d----- log
+d----- sql
+d----- tz-cloud-energy-base
+d----- tz-cloud-energy-gateway
+d----- tz-cloud-energy-server
+-a---- .codex-datasource-test.log
+-a---- .gitignore
+-a---- .hourly-history-source-tests.log
+-a---- .point-hourly-simplify-tests.log
+-a---- .point-hourly-stage-tests.log
+-a---- .precise-team-fix-tests.log
+-a---- .rea-273-test.log
+-a---- .rea-area-date-test.log
+-a---- .rea-coal-backfill-first.json
+-a---- .rea-coal-backfill-repeat.json
+-a---- .rea-coal-history-after.json
+-a---- .rea-coal-live-checks.json
+-a---- .rea-coal-process-before.json
+-a---- .rea-coal-source-test.log
+-a---- .rea-coal-today-after-first.json
+-a---- .rea-coal-today-after-repeat.json
+-a---- .rea-coal-today-before.json
+-a---- .rea-coal-two-days.json
+-a---- .rea-cross-line-test.log
+-a---- .rea-date-compile.log
+-a---- .rea-date-tests.log
+-a---- .rea-heat-code-test.log
+-a---- .rea-heat-conflict-test.log
+-a---- .rea-medium-unit-test.log
+-a---- .rea-monitor-multiplier-test.log
+-a---- .rea-process-coefficient-test.log
+-a---- .rea-process-integration-test.log
+-a---- .rea-process-live-check.log
+-a---- .rea-process-remote-20261117.json
+-a---- .rea-target-backfill-test.log
+-a---- .rea-team-daily-20261117.json
+-a---- .rea-team-daily-live.log
+-a---- .rea-team-daily-test.log
+-a---- AGENTS.md
+-a---- Jenkinsfile
+-a---- pom.xml
+-a---- README.md
+=== build files ===
+D:\workspace\energy\tz-cloud-energy-system\pom.xml
+D:\workspace\energy\tz-cloud-energy-system\tz-cloud-energy-base\pom.xml
+D:\workspace\energy\tz-cloud-energy-system\tz-cloud-energy-gateway\pom.xml
+D:\workspace\energy\tz-cloud-energy-system\tz-cloud-energy-server\pom.xml
+=== mybatis markers ===
+D:\workspace\energy\tz-cloud-energy-system\tz-cloud-energy-server\target\surefire-reports\TEST-com.xatz.energy.server.modules.instrument.mapper.EnergyInstrumentDataMapperTest.xml
+D:\workspace\energy\tz-cloud-energy-system\tz-cloud-energy-server\target\surefire-reports\TEST-com.xatz.energy.server.modules.instrument.mapper.EnergyInstrumentLogicalDeleteTest.xml
